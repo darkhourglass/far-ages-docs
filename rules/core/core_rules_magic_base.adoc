@@ -26,7 +26,7 @@ Die Art von Magie, die sich in beispielsweise Zaubersprüchen manifestiert, ist 
 Zauberer sind also geschickte Manipulatoren der ureigensten Grundlagen des Multiversums und setzen diese in ihren Zaubersprüchen und Verzauberungen neu zusammen.
 
 [[ref_core_magic_lore_spellcasting]]
-=== Spruchzauberei
+== Spruchzauberei
 
 Im Allgemeinen ist die Magie, die von den Magiern gewirkt wird, als Spruchzauberei bekannt.
 Dies beschreibt einen Vorgang, der eine feste Formel (einen Spruch) benutzt, um einen an diese Formel gebundenen Effekt zu erzielen.
@@ -48,7 +48,7 @@ mit der Zeit und bildeten das Fundament für die heute bekannte
 Spruchzauberei.
 
 [[ref_core_magic_lore_spells_and_schools]]
-=== Ursprung der Zaubersprüche und Zauberschulen
+== Ursprung der Zaubersprüche und Zauberschulen
 
 Die Magie spaltet sich in viele verschiedene Aspekte auf, die das
 Multiversum aufbauen. Diese Aspekte bilden die Grundlage jeder Art von
@@ -782,7 +782,6 @@ Dazu gelten folgende Voraussetzungen:
 * Die Zauberspruchliste muss entdeckt werden, zum Beispiel muss der Charakter ein <<ref_magic_items_createmagicalitem_grimoire,Grimoire>> finden, die ihm diese Liste erklärt.
 Diese Voraussetzung ist vergleichbar mit einem <<ref_core_magic_rules_spellcasting_spellspecifics_arcanesecret,arkanen Geheimnis>>.
 
-// TODO maybe link skill
 Hat ein Charakter nun Zugriff auf eine ergänzende Zauberspruchliste, kann er diese mit dem einmaligen Einsatz von 200 CP zu seiner Zauberschule hinzufügen.
 Er kann dann nach üblichen <<ref_core_magic_schools_learning_spells,Regeln>> Zaubersprüche aus dieser Liste lernen und aussprechen.
 Als weitere Einschränkung gilt, dass er nur 1 Zauberspruch pro Stufe in seiner Zauberschule von dieser Liste lernen kann, auch wenn die Liste eventuell mehrere pro Stufe anbietet.
@@ -901,10 +900,38 @@ Ein sehr erfahrener Elementarist kann den Pfad des Schicksals link:../../rules/a
 [[ref_core_magic_schools_highmagic]]
 ===== Hohe Magie
 
-//TODO
+
+wie viele ursprüngliche zauberschulen, z.b. Elementarismus,die Magie der Druiden und Schamanrn grhört die hohe Magie zu den Ältesten dokumentierten Magieanwendungen.
+unter den Errsten Hohrhen Magiern befinden sich die Waldelfen.
+Hohe Magie zeichnet sich dadurch aus, dass zum Zaubern im Gegensatz zu anderen Zauberschulen nicht ausschließlichein Aethergeqeebe grformt rird, um daraus einen Zauber zu wirken, sondern auch die Realität selbst verbiegen.
+
+
+
+[[ref_core_magic_schools_highmagic_maguscurse]]
+=== Fluch des Magus
+Jeder <spruchauberer, der diese Zauberschule behrrscht. kann den in diesem Kapitel beschriebenen nebeneffekt** Fluch des Maagus** nutzern:
+immer wenn der Zauberer einrn <zsauber spruch ausspricht; dessrn <<ref_core_magic_rules_spellcasting_spellspecifics_effect[<effekt] eine Kreatur betrifft, kann die Realität verbiegen und die Kreaturverfluchen.
+<dazu muss er dies bei <<ref_core_magic_rules_spellcasting_roll, Spruchzauberei-Probe>> dies ansagen und als xref:core_rules_battlesystem.adoc#ref_core_battle_additionalactions_bonusreactions[Bonus-Aktion] einsetzen.
+Dazu würfelt er eine weitere Probe auf xref:core_rules_talents_base.adoc#ref_talents_spellcasting[Spruchzauberei] gegen einen konkurrierenden xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_magic[Magie-Rettungswurf] der Zielkreatur.
+Bei einem erfolg, rehält die Zielkreatur einen der folgenden F,lüche nach Wahl des Zauberers:
+
+* die Kreatur erhält die Fähigkeit link:../../bestiary/skills/bestiary_skill_damagevulnerability.adoc[schadensanfälligkeit]auf eine vom Magus zu wählende  xref:core_rules_battlesystem.adoc#ref_core_battle_damage_damagetypes[Schadensart] außer xref:core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_primary_physical[physisch].
+* die Kreatur eerhält einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_disadvantage[Nachteil] auf ihre xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_concurrentrolls_attackingroll[Angriffsproben] oder alle xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves[rettungswürfe].
+* die Kreatur erhält einen Malus von -1,50 Meter auf ihre xref:core_rules_2d10_system.adoc#ref_core_2d10_characters_attributes_secondary_movementrate[BEW].
+
+
+Die Auswahl ist final.
+Jeder Fluch daueet 1W10+CH-Bonus an des Zauberes an Kampfphasen an und endet dann ohne weitere Nachteile für die Zielkreatur.
+
+Sind mehrere Kreaturen Ziel des Effekts, müssen die o.g. Proben bzw. Rettungswürfe individuell ausgewertet werden.
+Außerdem gilt ein Fluch für alle betroffenen Kreaturen, es könen keine individuellen Flüche bei einer <gruppe von Kreaturen gewäöhält werden.
+Diese Dauer muss mit der Auswahl des Fluches erfolgen und ändert sich nicht mehr.
+
+
+
 
 [[ref_core_magic_schools_illusionsm]]
-===== Illusionismus
+==== Illusionismus
 
 [quote, Byhragast „Eisauge“]
 Eure Augen sind euer wichtigstes Hilfsmittel, um die Wunder des Multiversums wahrzunehmen, jedoch lasst euch nicht täuschen!
@@ -916,8 +943,8 @@ Als Illusionen gelten alle Zaubersprüche, die als <<ref_core_magic_rules_spellc
 Dabei ist es unerheblich aus welcher Zauberspruchliste wirklich stammen.
 
 [[ref_core_magic_schools_illusionsm_doupt_illusion]]
-====== Illusionen durchschauen
-Um eine Illusion zu durchschauen, können Charaktere einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_alertness[Aufmerksamkeit-Rettungswurf] ablegen.
+===== Illusionen durchschauen
+Um eine *Illusion zu durchschauen*, können Charaktere einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_alertness[Aufmerksamkeit-Rettungswurf] ablegen.
 
 Der Mindestwurf für diesen Rettungswurf bestimmt sich aus 8 + <<ref_core_magic_rules_spellcasting_spellspecifics_potent,POT>> des Zauberspruches (oder Effekts), der sie erzeugte.
 

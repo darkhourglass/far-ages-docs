@@ -204,9 +204,10 @@ Die folgenden <<ref_magic_items_createmagicalitem_usages,Unterkapitel>> zeigen b
 [[ref_magic_items_createmagicalitem_talent]]
 === Talentbeschreibung
 *Voraussetzungen:* Artefaktkunde, Spruchzauberei 5, Aether Wahrnehmung 5, Wissen[Arkanes] 5 +
-*Mindestwurf:* SMW +
+*Mindestwurf:* speziell +
 *Ungeübte Anwendung:* Nein +
 *Verwandtes Attribut:* EN +
+*Kampf:* -+
 *Kampf:* - +
 *Beschreibung:* Mit diesem Talent kann ein Charakter magische Gegenstände herstellen.
 Solche Gegenstände zeichnen dadurch aus, dass Sie einen permanenten magischen Effekt in sich tragen.
@@ -227,6 +228,7 @@ Für jede Spruchrolle benötigt der Zauberer eine Stunde Zeit.
 Der Zauberer kann xref:core_rules_magic_base.adoc#ref_core_magic_rules_spellcasting_additionaleffects_reducepreparing[zusätzliche Effekte] für diesen Zauberspruch verwenden.
 Erhöhen diese die POT des Zauberspruches, so muss der Mindestwurf entsprechend angepasst werden.
 Diese können nach Beschreiben der Spruchrolle nicht mehr verändert werden.
+um die Arbeit an der Spruchrolle abzuschließen, ist eine Probe auf <<ref_magic_items_createmagicalitem, magischen Gegegenstans herstellen>> nötige mit Mindestwurf 8+ Pot des Zaubers.
 
 Der Zauberer kann jede Sprache verwenden, die er beherrscht.
 Er kann die Spruchrolle in „normaler“ Sprache verfassen, aber auch eine arkane Sprache verwenden.
@@ -251,6 +253,7 @@ Manche Grimoire sind jedoch so mächtig, dass sie nicht zerstört werden, sonder
 
 Der Wert in Silbermünzen eines verzauberten Grimoire ergibt sich aus der Summe über die POT aller Sprüchen multipliziert mit 500.
 Um einen Zauberspruch in das Grimoire zu schreiben, benötigt der Zauberer 1 Stunde Zeit.
+um die Arbeit am Grimoire abzuschließen, ist eine Probe auf <<ref_magic_items_createmagicalitem, magischen Gegegenstans herstellen>> nötige mit Mindestwurf 8+ Pot des zuletzt geschriebenen Zaubers.
 
 .Grimoire schreiben
 ====
