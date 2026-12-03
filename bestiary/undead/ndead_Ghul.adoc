@@ -1,4 +1,4 @@
-= Ghul
+= Ghoul
 
 *  link:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc[Untot] (xref:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc#ref_primary_creaturetype_undead_rules_powerlevel[Machtstufe] 5)
 
@@ -69,15 +69,16 @@ Lore
 
 == Offensiv
 
-* Talent 1
-* Talent 2
-* Fähigkeit 1
+* link:../skills/bestiary_skill_attack_bite.adoc[Biss]5, 2W6 1x
+* link:../skills/bestiary_skill_modification_infectious.adoc[infektiös] (Biss, link:../../compendiums/diseases/disease_ghulfever.adoc[Ghulfieber])
+* link:../skills/bestiary_skill_attack_claw.adoc[Klauen]5 3W6+ 2x
+* link:../skills/bestiary_skill_modification_rend.adoc[Zerreißen](Klauen)
 * Fähigkeit 2
 ...
 
 == Defensive
 
-* Talent 1
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichren]7
 * Talent 2
 * Fähigkeit 1
 * Fähigkeit 2
@@ -85,10 +86,11 @@ Lore
 
 == Sonstiges
 
-* link:../skills/bestiary_skill_fear.adoc[Furcht], die Angriffsstufe ist entweder 1 + Machtstufe oder die Stufe im Talent
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_sneak[Schleichen]6
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_hide[Verstecken] 6
 * link:../skills/bestiary_skill_unswayable.adoc[Unbeeinflussbar]
 * link:../skills/bestiary_skill_immutable_body.adoc[Unveränderlicher Körper]
-* Talent 1
+*link:../skills/bestiary_skill_senses_blindsense.adoc[Blindsinn, 12, 00 Meter]
 * Talent 2
 * link:../skills/../skills/specific/undead/bestiary_skill_undeadweak_tocontrol.adoc[einfach zu kontrollieren.]
 * Fähigkeit 2
