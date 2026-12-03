@@ -1,11 +1,13 @@
 = Ghoul
 
-*  link:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc[Untot] (xref:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc#ref_primary_creaturetype_undead_rules_powerlevel[Machtstufe] 5)
+*  link:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc[Untot] (xref:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc#ref_primary_creaturetype_undead_rules_powerlevel[Machtstufe] 3)
 
 *
 *
 * *GK:* 5
+
 * *CP:* 100
+
 
 * Sprachen:-
 
@@ -78,7 +80,7 @@ Lore
 
 == Defensive
 
-* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichren]7
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichen] 7
 * Talent 2
 * Fähigkeit 1
 * Fähigkeit 2
@@ -89,11 +91,13 @@ Lore
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_sneak[Schleichen]6
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_hide[Verstecken] 6
 * link:../skills/bestiary_skill_unswayable.adoc[Unbeeinflussbar]
+
 * link:../skills/bestiary_skill_immutable_body.adoc[Unveränderlicher Körper]
 *link:../skills/bestiary_skill_senses_blindsense.adoc[Blindsinn, 12, 00 Meter]
 * Talent 2
-* link:../skills/../skills/specific/undead/bestiary_skill_undeadweak_tocontrol.adoc[einfach zu kontrollieren.]
-* Fähigkeit 2
+* link:../skills/../skills/specific/undead/bestiary_skill_undeadweak_tocontrol.adoc[einfach zu kontrollieren]
+* link:../skills/../skills/specific/undead/bestiary_skill_undead_no_decay.adoc[kein Zerfall]
+
 
 == Regeln
 
