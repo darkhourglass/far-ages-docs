@@ -128,9 +128,13 @@ Unterschiedliche Quellen zum Beispiel Gift von Kreaturen können diesen Mindestw
 Leidet eine Kreatur aufgrund eines Fehlschlags um einem <<ref_core_adventures_hazards_poisons_resist,Gift zu widerstehen>> unter primären oder sekundären Effekten eines Gifts, so halten diese Effekte in der Regel so lange an, wie das Gift im Körper der Kreatur verbleibt.
 Zaubersprüche können Gifte neutralisieren.
 Während einer xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_regeneration_rest[Rast] kann eine erfolgreiche Probe auf eines der folgenden Talente:
+
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_survival[Überleben]
+
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_knowledge[Wissen (Medizin)]
+
 genutzt werden, um ein Gegenmittel zu erstellen und auf diese Weise das  Gift zu neutralisieren.
+
 Alternativ kann der SL den Rettungswurf pro langer Rast wiederholen lassen und bei einem Erfolg hat sich der Charakter erholt.
 
 [[ref_core_adventures_hazards_heat]]
@@ -149,16 +153,31 @@ xref:core_rules_adventures.adoc#ref_core_adventures_hazards_diseases[Krankheiten
 Der Aufenthalt in gefährlichen Gebieten kann zu einer Ansteckung führen oder der Kontakt mit einem Überträger.
 Manche Kreaturen tragen Krankheiten an ihren Klauen und ein Charakter steckt sich im Fall einer Verletzung an.
 
-Kommt ein Charakter in Kontakt mit einer Krankheit, muss er einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_fortitude[Körper-Rettungswurf] ablegen.
+Kommt ein Charakter in Kontakt mit einer Krankheit, muss er einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_fortitude[Körper-Rettungswurf] gegen deren *Stärke* ablegen.
 Der Mindestwurf für die Probe hängt von der <<ref_core_adventures_hazards_diseases_strengh,Stärke der Krankheit>> ab.
 Bei einem xref:ref_core_2d10_checks_successes[Erfolg] bleibt der Charakter von der Krankheit verschont.
-
+In der Regel ist dieser Rettungswurf für
 Jede Beschreibung einer Krankheit enthält einen *sekundären Effekt* und einen *primären Effekt*.
 Bei einem xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_failures[Misserfolg] tritt der primäre Effekt sofort ein.
 Im Fall eines xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_botches[Patzers] treten der primäre und der sekundäre Effekt sofort ein.
 
 [[ref_core_adventures_hazards_diseases_strengh]]
 ==== Stärke der Krankheit
+<die *Stärk einer Krankheit ist analog zu Stärke eines <<ref_core_adventures_hazards_poisons_strengh, gifts>> eine natürlich Zahl, die einen Minestwurf darstellt.
+
+[[ref_core_adventures_hazards_diseases_duration]]
+=== Dauer der Krankheit
+Abhänig von der _stärke_ einer KrabkheitmüssenKreaturen regelmäßig den <<<ref_core_adventures_hazards_diseases_resist, Rettungswurf>> wiederholen, z.B. eeinmal pro Rast.
+
+Wenn die letzte<einheit erreicht ist und der <rettungswurf erfolgreich, hat die Kreatur die Krankheit überstanden.
+<di folgende link:../tables/table_desises_strength_to_duration.adoc[Tabbelle] zeigt die Dauer in Tagen abhägig von der Stärke.
+Während einer xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_regeneration_rest[Rast] kann eine erfolgreiche Probe auf eines der folgenden Talente:
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_survival[Überleben]
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_knowledge[Wissen Medizin]
+
+genutzt werden, um eine Behandlung  zu erstellen und auf dem kranken einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_advantage[<vorteil]auf seinen nächsten <<ref_core_adventures_hazards_diseases_resist, Rettungswurf>> zu erlauben.
 
 [[ref_core_adventures_hazards_diseases_bloodcough]]
 ==== Bluthusten
@@ -174,6 +193,7 @@ Im Fall eines xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_botches[Patz
 
 [[ref_core_adventures_hazards_lava]]
 === Lava
+
 
 [[ref_core_adventures_hazards_sandstorms]]
 === Sandstürme

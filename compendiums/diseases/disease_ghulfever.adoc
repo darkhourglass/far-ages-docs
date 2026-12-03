@@ -1,0 +1,25 @@
+= ghulfieber
+*Stärke:* XX +
+*Primärer Effekt:* Die Kreatur erhält 1 <<ref_ghulfever_infectionstep, infektionsstufe>>>
+
+*Sekündärer Effekt:* Die Kreatur erhält 1W3 <<ref_ghulfever_infectionstep, infektionsstufen>>
+
+
+
+
+[[ref_ghulfever_infectionstep]]
+== infektionsstufe
+
+Jede Kreatur, die an <ghulfieber erkrankt, hat eine *Infektionsstufe*, eine abstrakte Zahl größer 0, die den Fortschritt der Krankheit symbolisiert.
+Währen der dauer der Krankheit erhält die Kreatur immer weitere Infektionsstufen kumulativ hinzu.
+in der u.g. Tabelle zeigt die Infektionbsstufe und zugehörigen Effekt.
+die effekte sind auch kmulativ und Enden erst wenn die krankheit enbdet.
+
+
+
+.Infektionsstufe bei Ghulfieber
+=====
+Ein charakter mit infektionsstufe 10 liedet an den effekten der Stufn 1 bia 10.
+=====
+
+

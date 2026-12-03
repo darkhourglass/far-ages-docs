@@ -1,0 +1,99 @@
+= Mantikor
+
+* link:../../rules/advanced/creaturetypes/primary/creaturetype_primary_monstrosity.adoc[Ungeheuer]
+* link:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_living.adoc[Lebendig]
+* *Progenitor:* Leviathan
+* GK: 7
+* CP: TBA
+
+
+
+
+== Beschreibung
+
+_Lore_
+Ähnlich der link:monstrosities_chimera.adoc[Chimäre] ist auch die Mantiko ein  Mischwesen, dass ggf.dank mitlink:bestiary_monstrosity_hydra.adoc[hydra-Blut]entstanden ist.
+im Grrgrenastz zur Hydra oder anderen vermuteten hxdrs-Bblut Midchwesen: besitzt die Mantikor keine mehrfaschen Köpfe, allerdings eine starke Rrgenerationsfähigkeit.
+yfür eine Kretur ihrer yGröße und Masse ist die Mantikor erstaunlich geschickt inschleichen und verstecken.
+Mantikoras empfinden ein bösrtiges Vergnügen daran, anderen Kreaturen bevorzug tHumnaboiden aufzulauern un diese au s dem Hinterhalt asnzugreifen.
+
+Eine Mantikor besitzt den muskolösen Körper eines Löwen, der in einem skorpionen schwanz endet. der ein paralysiernden Gift enthält.
+Auch ihr Kopf ähnelt einem Löwen, lldings mit einem viel zu humnoiden Gesicht.
+Daus Maul ist mit eine doppelten Reihe scharfer Zähne ausgestattet.
+Zwei ledrige Flügel wachsen aus dem Rücken einer Mantikor und verleihen Ihr beschränkt Flugfähigkeit.
+Außerdem besitzen Mantikor die Fähigkeit zu Sprechen, die sie nutzem, um Ihre Opfer einzuschüchtern un zu beleidigen.
+
+
+
+
+
+
+== Profil
+
+*ST:* XXX (+x) +
+*GE:* XXX (+x) +
+*KO:* XXX (+x) +
+*ER:* XXX (+x) +
+*EN:* XXX (+x) +
+*SB:* XXX (+x) +
+*CH:* XXX (+x) +
+
+//TP=TP-Bonus (GK) + (ST+KO)*5
+//MP=EN*10
+//SP=(SB+CH)*5
+*TP:* XXX +10 +
+*MP:* XXX +
+*SP:* XXX +
+
+// BEW= GK-Basis + (GE-5) * 1,50 (min 0)
+// INI= GE+ER
+// MAXTL= ST*15
+// MAXPOT=EN+3
+
+*BEW:* am Boden: 9,00 Meter, link:../skills/bestiary_skill_move_flight.adoc[Fliegen] 12, 00 Meter +
+*INI:* XXX +
+*MaxTL:* XXX +
+*MaxPOT:* XXX +
+
+*Aktionen:* 3 +
+*Rüstung:* XXX +
+*Resistenzen:* XXX +
+*Immunitäten:* link:../skills/bestiary_skill_immunity_to_poison.adoc[Giftimmunität] +
+
+== Rettungswürfe
+
+*Aufmerksamkeit:* ER+SB +
+*Disziplin:* SB+CH +3 +
+*Körper:* ST+KO +5 +
+*Magie:* EN+SB +
+*Reflex:* GE+ER +3 +
+
+== Offensiv
+
+* link:../skills/bestiary_skill_attack_bite.adoc[biss] 5, 1W12+2 , 1x
+* link:../skills/bestiary_skill_attack_claw.adoc[klauen]5, 1W6+2 2x
+* link:../skills/bestiary_skill_attack_stroke.adoc[Schwanzschlag]7, W6+1, 1x
+* link:../skills/specific/monstrosities/bestiary_skill_monstrosities_vicious.adoc[Brutal]
+* link:../skills/bestiary_skill_poison.adoc[Gift] (Schwanzschlag, xref:../../compendiums/poisions/poisions_paralyzing_venom.adoc[paralysierendes Gift])
+* Fähigkeit 2
+...
+
+== Defensive
+
+* Talent 1
+* Talent 2
+* Fähigkeit 1
+* Fähigkeit 2
+...
+
+== Sonstiges
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_sneak[Schleichen] 6
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_hide[Verastecken]7
+* link:../skills/bestiary_skill_ capable_of_speech.adoc[fähig fähig zu sprechen]
+
+* Talent 2
+* link:../skills/bestiary_skill_senses_darkvision.adoc[Dunkelsich] 24,00 Meter
+* link:../skills/bestiary_skill_regeneration.adoc[Regeneration (1W8+1 TP]
+
+== Regeln
