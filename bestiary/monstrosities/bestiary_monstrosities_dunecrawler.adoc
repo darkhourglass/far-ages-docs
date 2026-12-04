@@ -27,9 +27,12 @@ Die größte Gefahr geht auch von genau dieser Fähigkeit aus, denn der Dünenkr
 *MP:* 30 +
 *SP:* 60 +
 *BEW:* 9,00 Meter,
- * link:../skills/bestiary_skill_move_climb.adoc[Klettern, 6,00 Meter], +
- * link:../skills/bestiary_skill_move_burrow.adoc[Graben, 12,00 Meter] +
-* link:../skills/bestiary_skill_move_swim.adoc.adoc[Schwimmen, 12,00 Meter] +
+ * link:../skills/bestiary_skill_move_climb.adoc[Klettern, 6,00 Meter]
+
+ * link:../skills/bestiary_skill_move_burrow.adoc[Graben, 12,00 Meter]
+
+* link:../skills/bestiary_skill_move_swim.adoc.adoc[Schwimmen, 12,00 Meter]
+
 *INI:* +5 +
 *MaxTL:* 310 +
 *MaxPOT:* 6 +
