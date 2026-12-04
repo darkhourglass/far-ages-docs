@@ -11,9 +11,11 @@
 
 == Beschreibung
 
-_Lore_
-Ähnlich der link:monstrosities_chimera.adoc[Chimäre] ist auch die Mantiko ein  Mischwesen, dass ggf.dank mitlink:bestiary_monstrosity_hydra.adoc[hydra-Blut]entstanden ist.
-im Grrgrenastz zur Hydra oder anderen vermuteten hxdrs-Bblut Midchwesen: besitzt die Mantikor keine mehrfaschen Köpfe, allerdings eine starke Rrgenerationsfähigkeit.
+__"Angst macht das Fleisch so zart und würzig." __
+
+
+Ähnlich der link:monstrosities_chimera.adoc[Chimäre] ist auch die Mantikor ein  Mischwesen, dass ggf.dank mitlink:bestiary_monstrosity_hydra.adoc[hydra-Blut]entstanden ist.
+im Grrgrensatz zur Hydra oder anderen vermuteten hydra-Blut Midchwesen: besitzt die Mantikor keine mehrfaschen Köpfe, allerdings eine starke Rrgenerationsfähigkeit.
 yfür eine Kretur ihrer yGröße und Masse ist die Mantikor erstaunlich geschickt inschleichen und verstecken.
 Mantikoras empfinden ein bösrtiges Vergnügen daran, anderen Kreaturen bevorzug tHumnaboiden aufzulauern un diese au s dem Hinterhalt asnzugreifen.
 
@@ -25,25 +27,22 @@ Außerdem besitzen Mantikor die Fähigkeit zu Sprechen, die sie nutzem, um Ihre 
 
 
 
-
-
-
 == Profil
 
-*ST:* XXX (+x) +
-*GE:* XXX (+x) +
-*KO:* XXX (+x) +
-*ER:* XXX (+x) +
-*EN:* XXX (+x) +
-*SB:* XXX (+x) +
-*CH:* XXX (+x) +
+*ST:* 6 (+2) +
+*GE:* 12 (+3) +
+*KO:* 6 (+2) +
+*ER:* 7 (+2) +
+*EN:* 7 (+2) +
+*SB:* 12 (+3) +
+*CH:*7 (+2) +
 
 //TP=TP-Bonus (GK) + (ST+KO)*5
 //MP=EN*10
 //SP=(SB+CH)*5
-*TP:* XXX +10 +
-*MP:* XXX +
-*SP:* XXX +
+*TP:* 72  +
+*MP:*70 +
+*SP:* 70 +
 
 // BEW= GK-Basis + (GE-5) * 1,50 (min 0)
 // INI= GE+ER
@@ -51,22 +50,23 @@ Außerdem besitzen Mantikor die Fähigkeit zu Sprechen, die sie nutzem, um Ihre 
 // MAXPOT=EN+3
 
 *BEW:* am Boden: 9,00 Meter, link:../skills/bestiary_skill_move_flight.adoc[Fliegen] 12, 00 Meter +
-*INI:* XXX +
-*MaxTL:* XXX +
-*MaxPOT:* XXX +
+*INI:* +5 +
+*MaxTL:* 90 +
+*MaxPOT:* 10+
 
 *Aktionen:* 3 +
-*Rüstung:* XXX +
+*Rüstung:* - +
 *Resistenzen:* XXX +
 *Immunitäten:* link:../skills/bestiary_skill_immunity_to_poison.adoc[Giftimmunität] +
 
 == Rettungswürfe
 
-*Aufmerksamkeit:* ER+SB +
-*Disziplin:* SB+CH +3 +
-*Körper:* ST+KO +5 +
-*Magie:* EN+SB +
-*Reflex:* GE+ER +3 +
+*Aufmerksamkeit:* +5+ +
+*Disziplin:*++8 +
+*Körper:* +9 +
+*Magie:* +5 +
+*Reflex:* +8 +
+
 
 == Offensiv
 
@@ -80,20 +80,22 @@ Außerdem besitzen Mantikor die Fähigkeit zu Sprechen, die sie nutzem, um Ihre 
 
 == Defensive
 
-* Talent 1
-* Talent 2
-* Fähigkeit 1
-* Fähigkeit 2
-...
+*xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichen] 7
 
 == Sonstiges
 
-* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_sneak[Schleichen] 6
-* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_hide[Verastecken]7
-* link:../skills/bestiary_skill_ capable_of_speech.adoc[fähig fähig zu sprechen]
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_athletics[Athletik] 7
 
-* Talent 2
-* link:../skills/bestiary_skill_senses_darkvision.adoc[Dunkelsich] 24,00 Meter
+*xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_intimidate[Einschüchtern] 8
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_sneak[Schleichen] 6
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_hide[Verstecken] 7
+
+* link:../skills/bestiary_skill_ capable_of_speech.adoc[zu sprechen]
+
+* link:../skills/bestiary_skill_senses_darkvision.adoc[Dunkelsicht] 24,00 Meter
 * link:../skills/bestiary_skill_regeneration.adoc[Regeneration (1W8+1 TP]
 
 == Regeln
+
+== Taktik
