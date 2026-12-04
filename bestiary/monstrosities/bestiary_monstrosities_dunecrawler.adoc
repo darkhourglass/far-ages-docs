@@ -5,6 +5,7 @@
 * GK: 6
 * CP: 5000
 * Sprachen: -
+
 == Beschreibung
 
 Lore
@@ -28,7 +29,7 @@ Die größte Gefahr geht auch von genau dieser Fähigkeit aus, denn der Dünenkr
 *BEW:* 9,00 Meter,
  * link:../skills/bestiary_skill_move_climb.adoc[Klettern, 6,00 Meter], +
  * link:../skills/bestiary_skill_move_burrow.adoc[Graben, 12,00 Meter] +
-* link:../skills/bestiary_skill_move_swim.adoc.adoc[Schwimmn, 12,00 Meter] +
+* link:../skills/bestiary_skill_move_swim.adoc.adoc[Schwimmen, 12,00 Meter] +
 *INI:* +5 +
 *MaxTL:* 310 +
 *MaxPOT:* 6 +
@@ -37,7 +38,9 @@ Die größte Gefahr geht auch von genau dieser Fähigkeit aus, denn der Dünenkr
 *Resistenzen:* +
 link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz] xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_primary_interlect[Interlekt], xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_magical_aether[Aether]
 *Immunitäten:* +
+
 link:../skills/bestiary_skill_immunity_to_diseases.adoc[Krankheitsimmunität]
+
 link:../skills/bestiary_skill_immunity_to_knockdown.adoc[Immun gegenüber Niederschlag]
 
 == Rettungswürfe
