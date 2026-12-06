@@ -9,12 +9,23 @@
 * *CP:* 100
 
 
-* Sprachen:-
+* Sprachen:keine
+
 
 
 == Beschreibung
 
 Lore
+
+Da Ghule im Gegensatz zu anderen Untoten keine qiederbelebten Leichen sind, verotten sie mit der Zeit nivht und können sehr lange existieren.
+außerden bwésagen Legenden, dass Ghule durch den Konsdum von Leichenund humanoiden deren Wissen und Intelligenz erhalten.
+<ghule, die lange genug existierenm können so viel Wissen erlangm dass sie selbstintellekt entwickel und zu einemGhul-König werden.
+
+
+
+///TODO link
+
+
 
 == Profil
 
@@ -91,15 +102,23 @@ Lore
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_sneak[Schleichen]6
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_hide[Verstecken] 6
 * link:../skills/bestiary_skill_unswayable.adoc[Unbeeinflussbar]
++ <<ef_bestiary_ghul_rules_consum_knowledge,Konsumiere Wissen>>
 
 * link:../skills/bestiary_skill_immutable_body.adoc[Unveränderlicher Körper]
+
 *link:../skills/bestiary_skill_senses_blindsense.adoc[Blindsinn, 12, 00 Meter]
-* Talent 2
+
 * link:../skills/../skills/specific/undead/bestiary_skill_undeadweak_tocontrol.adoc[einfach zu kontrollieren]
 * link:../skills/../skills/specific/undead/bestiary_skill_undead_no_decay.adoc[kein Zerfall]
 
 
 == Regeln
+[[ef_bestiary_ghul_rules_consum_knowledge]]
+=== Konsumiere Wissen
+Konsumiert ein Gggul den alten oder frischen Leichnsm rines Humanoiden, er hält der <ghul das <wissen der Person zu Lebzeiten.
+Da Ghule in de Regel nicht sprechen, bringen  ihnen die Erinnerungen wenig.
+Stattdessen erhält der Ghul für 24 Stunden ein brliebiges Talent mit halbierter <stufe (abegrundet, minimal 1 Stufe), das die kreatur zuLebzeiten besessen hatte.
+das Talent kaNN VOM SL ausgesucht oder zufälligbestimmt werden.
 
 
 == Taktik

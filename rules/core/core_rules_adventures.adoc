@@ -54,8 +54,6 @@ Die nötige Anzahl der Erfolge entspricht der Stärke des Erdbebens.
 Außerdem muss jede Kreatur zu Beginn ihrer Kampfphase einen xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_fortitude[Körper-Rettungswurf] bestehen oder sie geht xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_condition_onground[zu Boden].
 Auch bei dieser Probe ist die nötige Anzahl der Erfolge gleich der Stärke des Erdbebens.
 
-//TODO
-
 |===
 |Stärke des Erdbebens |Effekt auf Kreaturen |Effekt auf Gebäude |Effekt auf Gegenstände
 
@@ -203,41 +201,24 @@ genutzt werden, um eine Behandlung  zu erstellen und auf dem kranken einen xref:
 
 Alle Kreaturen im Wirkungsbereichs des Sandsturmes werden von dessen Effekten betroffen, solange sie sich im Wirkungsbereich befinden.
 Alle Effekte auf Kreaturen sind kumulativ, ein Sandsturm der Stärke 3 verursacht beispielsweise alle Effekte der Stärke 1, 2 und 3.
-
-//TODO
+es gilt immer nur höchste Malus.
 
 |===
-|Stärke des Sandsturmes |Effekt auf Kreaturen |Effekt auf Gebäude |Effekt auf Gegenstände
+|Stärke des Sandsturmes |Situationmalus und effekt für Kreaturen |Effekt auf Gebäude |Effekt auf Gegenstände
 
 |1
-|xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] -5
-|Column 3, row 1
-|Column 4, row 1
+|-1 und Halbierte BEW pro Kampfphase
+||
 
-|2
-|Halbierte BEW pro Kampfphase
-|Column 3, row 2
-|Column 4, row 2
+|2bis 3
+|-2 und Halbierte BEW pro Kampfphase
+|||4|-4 und Halbierte BEW pro Kampfphase
+|||5|-4und 2W6 Schaden zu Beginn des eigenen Zuges
+|||5
+||||
 
-|3
-|xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] -5, 2W6 Schaden
-|Column 3, row 3
-|Column 4, row 3
 
-|4
-|2W6 Schaden
-|Column 3, row 4
-|Column 4, row 4
 
-|5
-|xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] -5, 2W6 Schaden
-|Column 3, row 5
-|Column 4, row 5
-
-|6
-|4W6 Schaden
-|Column 3, row 6
-|Column 4, row 6
 |===
 
 [[ref_core_adventures_hazards_snowstorms]]
@@ -250,40 +231,32 @@ Alle Effekte auf Kreaturen sind kumulativ, ein Sandsturm der Stärke 3 verursach
 Alle Kreaturen im Wirkungsbereichs des Schneesturmes werden von dessen Effekten betroffen, solange sie sich im Wirkungsbereich befinden.
 Alle Effekte auf Kreaturen sind kumulativ, ein Schneesturm der Stärke 3 verursacht beispielsweise alle Effekte der Stärke 1, 2 und 3.
 
-//TODO
 
 |===
-|Stärke des Schneesturms |Effekt auf Kreaturen |Effekt auf Gebäude |Effekt auf Gegenstände
+|Stärke des Schneesturms |Malus und Effekt auf Kreaturen |Effekt auf Gebäude |Effekt auf Gegenstände
 
 |1
-|xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] -5
-|Column 3, row 1
-|Column 4, row 1
+|-2 und Halbierte BEW pro Kampfphase
 
-|2
-|Halbierte BEW pro Kampfphase
-|Column 3, row 2
-|Column 4, row 2
+
+|
+|
+
 
 |3
-|xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] -5, 2W6 Schaden
-|Column 3, row 3
-|Column 4, row 3
+|-2 und 2W6 Schaden zu Beginn des eiggenen Zugs
 
+||
 |4
-|2W6 Schaden
-|Column 3, row 4
-|Column 4, row 4
+| -4 und2W6 Schaden Beginn des eiggenen Zugs
+|
 
-|5
-|xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] -5, 2W6 Schaden
-|Column 3, row 5
-|Column 4, row 5
+||-5 und2W6 Schaden Beginn des eiggenen Zugs
+|
+|
 
-|6
-|4W6 Schaden
-|Column 3, row 6
-|Column 4, row 6
+|6|6|-6 und 4W6 SchadenBeginn des eiggenen Zugs
+|||7|||
 |===
 
 
@@ -297,7 +270,7 @@ Alle Effekte auf Kreaturen sind kumulativ, ein Schneesturm der Stärke 3 verursa
 Alle Kreaturen im Wirkungsbereichs des Sturmes werden von dessen Effekten betroffen, solange sie sich im Wirkungsbereich befinden.
 Alle Effekte auf Kreaturen sind kumulativ, ein Sturm der Stärke 3 verursacht beispielsweise alle Effekte der Stärke 1, 2 und 3.
 
-//TODO
+
 
 |===
 |Stärke des Sturmes |Effekt auf Kreaturen |Effekt auf Gebäude |Effekt auf Gegenstände
@@ -1188,4 +1161,10 @@ Manche Krieger benutzen auch spezielle Waffen, die sie sich auf ihre Prothese sc
 Von wortwörtlich fantastischer Qualität sind Prothesen technomantischen Ursprungs.
 Diese Geräte werden mit der körpereigenen Magie angetrieben und verhalten sich wie das alte Glied.
 Zumindest im Idealfall, man kann sich vorstellen, dass ein solches kompliziertes und auch noch teilweise magisches Konstrukt Fehler anfällig ist oder durch starke, magische Felder und Entladungen beeinträchtigt werden kann.
-
+[[ref_core_adventures___sleeping_waking_up]]
+==== schlafen und AUfwachen
+Während einer xref:core_rules_2d10_system.adoc#ref_core_2d10_regeneration_long_rest[langen Rast]wird angenommen, dss link:../advanced/creaturetypes/secondary/creaturetype_secondary_living.adoc[lebende] Kreaturenxref:core_rules_2d10_system.adoc#ref_core_2d10_condition_sleeping[dchlafen].
+um frühhzeitig _*aufzuwachen*_.
+Dazu kann der SL einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_alertness[Aufmerksamkeits-Rettungswurf] oder eine Probe auf xref:core_rules_talents_base.adoc#ref_talents_discoverhidden[Verbirgenes entdecken] verlangen.
+Als Mindest wurf kann das Ergebnis einer xref:core_rules_talents_base.adoc#ref_talents_sneak[Schleichen-Probe] angestzt werden.
+Wenn Kresturen nicht sufwsachen, können sie xref:core_rules_battlesystem.adoc#ref_core_battle_cycle_supriseattack[überrascht] werden.
