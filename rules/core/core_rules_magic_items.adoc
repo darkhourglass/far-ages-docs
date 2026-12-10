@@ -150,11 +150,15 @@ Dies könnte durchaus auf diese Fähigkeiten schließen lassen.
 === Bindung
 Manche Gegenstände und Artefakte erfordern den Aufbau einer *Bindung* zu ihrem Träger oder Verwender.
 Diese ist als Eigenschaft in der Beschreibung des Gegenstandes in der Regel explizit angegeben.
-Diese Bindung ist beispielsweise ein permanentes Opfer von xref:core_rules_2d10_system.adoc#ref_core_2d10_pools_tp[TP].
-Solange die Bindung zwischen Gegenstand und Träger besteht, reduziert sich dessen maximaler TP-Pool um diesen Wert.
+Diese Bindung ist beispielsweise ein permanentes Opfer von Punkten sus einrem POOL, z.B.xref:core_rules_2d10_system.adoc#ref_core_2d10_pools_tp[TP].
+Solange die Bindung zwischen Gegenstand und Träger besteht, reduziert sich dessen maximaler Pool um diesen Wert.
+Dieser Punkt kann nicht xref:core_rules_2d10_system.adoc#ref_core_2d10_regeneration[regeneriert]werden.
 Löst der Träger die Bindung zum Gegenstand auf, kann er diese Differenz wieder regenegieren.
 Andere Pools funktionieren analog.
 Sowohl das Aufbauen wie das Abbauen einer Bindung zu einem magischen Gegenstand ist ein Ritual, das ca. 10 Minuten Konzentration erfordert.
+
+EinCharakter, der eine Bindung mit einem Gegenstand eingagen ist, wird auch als *Besitzter* bezeichnet.
+
 
 [[ref_magic_items_artefacts]]
 == Artefakte
@@ -162,7 +166,7 @@ Als gesonderte Kategorie magischer Gegenstände sind *Artefakte* zu sehen, die s
 1. Artefakte können und werden nicht gezielt hergestellt. Stattdessen entwickeln sich Artefakte im Laufe der Zeit durch Legendenbildung zu dem Stand, an dem sie heute sind.
 2. Artefakte sind einzigartig und keine Massenproduktion
 3. Artefakte können nicht einfach aufgehoben und genutzt werden, jedes Artefakt ist ein Abenteuer für sich
-4. Artefakte werden als Gegenstand mit <<ref_magic_items_powerlevel,Machtstufe 8+>> behandelt.
+4. Artefakte werden als Gegenstand mit <<ref_magic_items_powerlevel,Machtstufe 8 und höher>> behandelt.
 Artefakte, die <<ref_magic_items_artefacts_identification,identifiziert>> wurden, können nach den gleichen Richtlinien wie magischen Gegenstände <<ref_magic_items_usage,verwendet>> werden.
 
 [[ref_magic_items_artefacts_identification]]

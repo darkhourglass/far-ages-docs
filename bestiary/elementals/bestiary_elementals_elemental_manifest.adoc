@@ -276,27 +276,15 @@ Abhängig von ihrem Element erhalten Manifeste außerdem noch die folgenden Modi
 |+50
 |-
 
+|-
 |Feuer
-|-
-|+2
-|-
-|+3
-
+|-|-|Lu|
 |Luft
 |+3,00
-|+2
-|-
-|-
+|+3,00
+|
 
-|Wasser
-|-
-|-
-|Wasser
-|
-|+2
-|
-|
-|
+
 |===
 
 [[ref_bestiary_elemental_rules_profile_talents]]
@@ -309,13 +297,13 @@ Jedes Manifest lernt die folgenden Talente:
 Der Bonus für die xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_checks_talentchecks[Talentprobe] berechnet sich aus dem üblichen xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_characters_attributes_bonus[Attributsbonus], der mit dem jeweiligen Talent assoziert wird und +1 pro 2 Machtstufen.
 
 .Talente für elementare Manifeste
-====
-Das Feuer-Manifest mit Machtstufe 6 aus dem vorherigen Beispiel erhält die folgenden Talentboni:
+
+Das Feuer-Manifest mit Machtstufe 6 aus dem vorherigen Beispiel erhält die folgenden Talente:
 
 * Ausweichen 3 (+2)
 * Verborgenes Erkennen 3 (+2)
 
-====
+
 
 [[ref_bestiary_elemental_rules_profile_skills]]
 ==== Fähigkeiten
