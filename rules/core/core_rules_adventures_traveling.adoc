@@ -20,7 +20,7 @@ Die Rationen in der link:../../compendiums/items/mundane/compendium_mundaneitems
 
 * 2,5 Tagesrationen pro Etappe extra
 
-am Ende der etappe ist ein xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_fortitude[körperRettungswurf]zu bestehen oder die reisende kreaturerhältet 1 stufe xref:core_rules_2d10_system.adoc#ref_core_2d10_condition_exhausted[Erschöpfung].
+am Ende der etappe ist ein xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_fortitude[körper-Rettungswurf]zu bestehen oder die reisende Kreatur erhältet 1 stufe xref:core_rules_2d10_system.adoc#ref_core_2d10_condition_exhausted[Erschöpfung].
 pro fehlender Portion Wasser und Essen erhält der o.g.Rettungswurf einen xref:core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_malus[Malus] on -3.
 
 == Eine Etappe
@@ -100,6 +100,8 @@ unpassende Ergbnise dürfen wiedeholt werden.
 
 Die Modifikatoren für Wetter und Gefahren werden in den folgenden Abschnitten verwendet.
 
+[[ref_core_travel_weather]]
+
 === Wetterbedingungen
 
 für jede etappe kann zufälliges wetter bestimmt werden.
@@ -140,16 +142,19 @@ Dazu wird der _WEttermodifikator_ der Umgebung bnötigt.
 |umgbungsspezifischer Sturm(Sand, Schnee)
 | -6
 |===
-
+[[ref_core_travel_random_events]]
 === Zufällige Ereignisse
 
 
 Der SL kann das Auftreren eines Ereignisses auch abhänigig machen, ob die o.g. Proben erfolgreich waren.
-siehe link:../tables/random/ranom_table_traveling_event2.adoc[tabelle] für zufällige Ereignisse.
+siehe link:../tables/random/ranom_table_traveling_event2.adoc[tabelle für zufällige Ereignisse].
+[NOTE]
+Die zufällige Gefahr ist Teil der zufälligen Ereignisse.
 
 
+[[ref_core_travel_random_dsnger]]
 === Zufällige Gefahren
-
+link:../tables/random/random_table_travelling_danger.adoc[<tsbelle für zufällige gefahren].
 
 
 
