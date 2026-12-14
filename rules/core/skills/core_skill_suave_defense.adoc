@@ -1,6 +1,10 @@
 = Charmante Verteidigung
 
-*Voraussetzungen:* - +
-*Typ:* Bewegung, Passiv +
-*Überanstrengung:* - +
+*Voraussetzungen:* Attributsdbonus CH minestens +1 +
+*Typ:* Reaktion +
+*Überanstrengung:* 1 +
 *CP:* 100 +
+Immer wenn Du ein xref:../core_rules_battlesystem.adoc#ref_core_battle_reaction_use_defensive_talent[Verteidigungtalent] einsetzt, darfst Du diese fähigkeit mit dem <einsatz der xref:../core_rules_battlesystem.adoc#ref_core_battle_damage_strain[überanstrengung]verwenden.
+Du darfstFAST drinen halbenn xref:../core_rules_2d10_system.adoc#ref_core_2d10_characters_attributes_bonus[Attributsbonus]deines CH-Attributs( geteilt durch 2, abgerundet, minimal 1)
+
+Ist Dein Attributsbonus +0, darfst Du diese Fähigkeit nicht einsetzen.
