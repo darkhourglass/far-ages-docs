@@ -48,7 +48,8 @@ link:../skills/bestiary_skill_move_flight.adoc[Fliegen] 9,00 Meter +
 
 == Rettungswürfe
 
-*Aufmerksamkeit:* +4 +
+*Aufmerksamkeit: +4 +
+
 *Disziplin:* +5 +
 *Körper:* +12 +
 *Magie:* +3 +
@@ -59,28 +60,13 @@ link:../skills/bestiary_skill_move_flight.adoc[Fliegen] 9,00 Meter +
 * link:../skills/bestiary_skill_attack_impale.adoc[Schwanzdorn-Aufspießen] 9 3W6+5 1x
 * link:../skills/bestiary_skill_attack_bite.adoc[Biss] 9 2W6+5 2x
 * link:../skills/bestiary_skill_attack_claw.adoc[Klauen] 9 1W6+5 2x
-* link:../skills/specific/monstrosities/bestiary_skill_monstrosities_vicious.adoc[Brutal]
-
 == Defensive
 
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichen] 7
 
 == Sonstiges
 
-* link:../skills/bestiary_skill_senses_keensenses.adoc[Geschärfte Sinne (Geruch)]
 * xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_discoverhidden[Verborgenes erkennen] 8
 
-* xref:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_draconic.adoc#ref_secondary_creaturetype_draconic_rules_skills_descendent_blood[Verwandtes Blut]
 
 == Regeln
-
-[[ref_bestiary_wvyern_variants]]
-=== Varianten
-Lindwürmer sind sehr anpassungsfähig und einige Gruppen haben neue Unterarten gebildet, die bestimmte Landstriche für ihr Überleben vereinahmt haben.
-Das hier vorgestellte Profil gilt für all diese Lindwürmer und wird nach den u.g. Vorgaben angepasst, wenn Lindwürmer in den jeweiligen Umweltbedingungen angetroffen werden:
-
-* *Wüste:* link:../skills/bestiary_skill_apated_to_heat.adoc[Hitze angepasst]
-
-* *Arktis:* link:../skills/bestiary_skill_apated_to_cold.adoc[Kälte angepasst]
-
-* *Wald:* link:../skills/bestiary_skill_move_strider_forest.adoc[Waldwanderer]

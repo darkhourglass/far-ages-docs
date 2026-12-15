@@ -1,1 +1,109 @@
 = Skelett (Lindwurm)
+
+
+*  link:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc[Untot] (xref:../../rules/advanced/creaturetypes/primary/creaturetype_primary_undead.adoc#ref_primary_creaturetype_undead_rules_powerlevel[Machtstufe] 8)
+*
+* link:../../templates/bestiary_template_undead_skeleton.adoc[Skelett]
+* *GK:* 8
+* *CP:* TBA
+* Sprachen:-
+
+== Beschreibung
+
+Lore
+
+== Profil
+
+*ST:* 14 (+4) +
+*GE:* 7 (+2) +
+*KO:* 11 (+3) +
+EN: 5 (+1)+
+SB: 7 (+2)+
+CH: 5 (+1)+
+
+
+//TP=TP-Bonus (GK) + (ST+KO)*5
+//MP=EN*10
+//SP=(SB+CH)*5
+*TP:* XXX ++30+20
+*MP:* XXX +
+*SP:* - +
+
+// BEW= GK-Basis + (GE-5) * 1,50 (min 0)
+// INI= GE+ER
+// MAXTL= ST*15
+// MAXPOT=EN+3
+
+*BEW:* Boden: 15,00 Meter +
+link:../skills/bestiary_skill_move_flight.adoc[Fliegen] 9,00 Meter +
+*INI:* +3+ +
+*MaxTL:* 60 +
+*MaxPOT:* 8 +
+
+*Aktionen:* 3 +
+*Rüstung:* link:../skills/bestiary_skill_naturalarmor.adoc[Natürliche Rüstung] 5 (dichte Schuppen, alle Trefferzonen) +
+
+*Resistenzen:*
+
+* link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz](xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_aspectelemental_frost[Frost])
+* link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz](xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_magical_illusionary[Illusionär])
+* link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz](xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_aspectelemental_shock[Schock])
+
+*Immunitäten:*
+
+* link:../skills/bestiary_skill_immunity_to_poison.adoc[Giftimmunität]
+* link:../skills/bestiary_skill_immunity_to_diseases.adoc[Krankheitsimmunität]
+* link:../skills/bestiary_skill_immunity_to_conditions.adoc[Immun gegenüber Zuständen (Körper)]
+* link:../skills/bestiary_skill_immunity_to_conditions.adoc[Immun gegenüber Zuständen (Verstand)]
+* link:../skills/bestiary_skill_immunity_to_knockdown.adoc.adoc[Immun gegenüber Niederschlag]
+* link:../skills/bestiary_skill_damagerimmunity.adoc.adoc[Schadensimmunität](xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_primary_mental[Mental])
+* link:../skills/bestiary_skill_damagerimmunity.adoc.adoc[Schadensimmunität](xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_magical_necrotic[Nekrotisch])
+* link:../skills/bestiary_skill_damagerimmunity.adoc.adoc[Schadensimmunität](xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_strain[Überanstrengung])
+
+== Rettungswürfe
+*Aufmerksamkeit:* +5B +
+*Disziplin:*+6 +
+*Körper:* S12 +
+*Magie:* +85 +
+*Reflex:* +2 +
+
+== Offensiv
+
+* link:../skills/bestiary_skill_attack_impale.adoc[Schwanzdorn-Aufspießen] 9 3W6+4 1x
+
+* link:../skills/bestiary_skill_attack_bite.adoc[Biss] 9 2W6+4 2x
+
+* link:../skills/bestiary_skill_attack_claw.adoc[Klauen] 9 1W6+4 2x
+
+...
+
+== Defensive
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichen] 7
+
+== Sonstiges
+
+
+
+== Sonstiges
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_discoverhidden[Verborgenes erkennen]
+
+* link:../skills/bestiary_skill_fear.adoc[Furcht], die Angriffsstufe ist entweder 9
+* link:../skills/bestiary_skill_immutable_body.adoc[Unveränderlicher Körper]
+* Talent 1
+* Talent 2
+* Fähigkeit 1
+* Fähigkeit 2
+
+== Regeln
+
+
+== Taktik
+
+
+
+
+
+
+
