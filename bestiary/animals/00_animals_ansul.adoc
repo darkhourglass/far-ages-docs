@@ -1,0 +1,107 @@
+= Ansul
+
+* link:../../rules/advanced/creaturetypes/primary/creaturetype_primary_animal.adoc[Tier]
+* * link:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_magical.adoc[Magisch]
+
+* Templates
+* GK: 6
+* CP: TBA
+* Sprachen: -
+== Beschreibung
+
+Lore
+
+== Profil
+
+*ST:* XXX (+x) +
+*GE:* XXX (+x) +
+*KO:* XXX (+x) +
+*ER:* XXX (+x) +
+*EN:* XXX (+x) +
+*SB:* XXX (+x) +
+*CH:* XXX (+x) +
+
+//TP=TP-Bonus (GK) + (ST+KO)*5
+//MP=EN*10
+//SP=(SB+CH)*5
+*TP:* XXX +
+*MP:* XXX +
+*SP:* XXX +
+
+// BEW= GK-Basis + (GE-5) * 1,50 (min 0)
+// INI= GE+ER
+// MAXTL= ST*15
+// MAXPOT=EN+3
+
+*BEW:* XXX +
+*INI:* XXX +
+*MaxTL:* XXX +
+*MaxPOT:* XXX +
+
+*Aktionen:* 3 +
+*Rüstung:* XXX +
+*Resistenzen:*  +
+* link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz](xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_magical_aether[Aether])
+* link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz] xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_primary_interlect[Intellekt]
+*Immunitäten:*  +
+
+== Rettungswürfe
+
+*Aufmerksamkeit:* ER+SB +
+*Disziplin:* SB+CH +
+*Körper:* ST+KO +
+*Magie:* EN+SB +
+*Reflex:* GE+ER +
+
+== Offensiv
+
+* Talent 1
+* Talent 2
+* Fähigkeit 1
+* Fähigkeit 2
+...
+
+== Defensive
+
+* Talent 1
+* Talent 2
+* Fähigkeit 1
+* Fähigkeit 2
+...
+
+== Sonstiges
+
+
+* xref:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_magical.adoc#ref_secondary_creaturetype_magical_rules_magical_nature[Magische Natur]
+
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_discoverhidden[Verborgenes erkennen] 8
+
+* link:../skills/bestiary_skill_senses_darkvision.adoc[Dunkelsicht] (60,00 Meter)
+
+*link:../skills/bestiary_skill_possible_mount.adoc[mögliches Reittier]
+
+*<<ref_asnsul_rules_empsthic_Shadowstrider, Schattenmgänger>>
+
+* <<<ref_asnsul_rules_empsthic_connection, Emphatische Verbindung>>
+
+
+* Fähigkeit 2
+
+== Regeln
+
+[[ref_asnsul_rules_empsthic_connection]]
+=== emphastische Verbindunng
+Ist ein Ansul Reiitier eine link:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_living.adoc[lebenden] Kreatur, können beide eine tiefe emphatisch Bindung eingehem, um sich gegenseitig in astärke zu unterstützen.
+<sind beide maximal 3,00 Meter von einander entfernt, erhalten beide einen xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_checks_advantage[Vorteil] auf ihre xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_checks_saves[rettungswürfe].
+gleichzeitig erleiden beide die Schwäche des Anderen: immer wenn ei n partner xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_characters_attributes_secondary_pool_sp[SP]verliert, verliert der andere Partner automatisch die gleicheMenge.
+
+
+
+[[ref_asnsul_rules_empsthic_Shadowstrider]]
+==== sachattengänger
+mit Einsatz einer xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_additionalactions_bonusactions[bponus-Aktion]und von 1MP darf ein Ansul diese Fähigkeit aktivieren.
+<es beschwört eine Blase aus Schatten und elementarer Luftum sich, so dass grazil über den Boden gleiten  kann.
+Fadurch erleidet das Ansul keine Einschränkung durch xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_movement_difficultterrian[schqieriges Gelände].
+Ein Ansul mit Reiter muss 2 MP augeben, um den Vortei dieser Fähigkriit nutzn zu können.
+
+== Taktik
