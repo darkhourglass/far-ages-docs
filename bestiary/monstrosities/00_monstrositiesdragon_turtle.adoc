@@ -39,7 +39,7 @@ Lore
 *MaxPOT:* XXX +
 
 *Aktionen:* 3 +
-*Rüstung:* XXX +
+*Rüstung:* link:../skills/estiary_skill_modifikation_unbreakable.adoc.adoc[nunnaxchgiebigeatürliche Rüstung](8, alle Trefferzomen) +
 *Resistenzen:* XXX +
 *Immunitäten:* XXX +
 
@@ -48,12 +48,13 @@ Lore
 *Aufmerksamkeit:* ER+SB +
 *Disziplin:* SB+CH +3 +
 *Körper:* ST+KO +5 +
-*Magie:* EN+SB +
+*Magie:* EN+SB +10+
 *Reflex:* GE+ER +3 +
 
 == Offensiv
 
-* Talent 1
+link:../skills/bestiary_skill_attack_odem.adoc[Brackwasserodem](8, 3W6, xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_damage_damagetype_elemental_water[wasser], 15,00 Meter)
+
 * Talent 2
 * link:../skills/specific/monstrosities/bestiary_skill_monstrosities_vicious.adoc[Brutal]
 
@@ -63,8 +64,11 @@ Lore
 
 * Talent 1
 * Talent 2
-* Fähigkeit 1
-* Fähigkeit 2
+link:../skills/specific/turtles/bestiary_skill_casrapace.adoc[panzer]
+
+* link:../skills/bestiary_skill_superior_save.adoc[überlegener Rettungswurf (Magie)]
+
+* link:../skills/bestiary_skill_magiv_mirror.adoc[Zauberspiegel]
 ...
 
 == Sonstiges

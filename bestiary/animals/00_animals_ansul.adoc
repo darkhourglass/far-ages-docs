@@ -11,32 +11,39 @@
 
 Lore
 
+Auch wenn sie so wirke, azuls sin keine Misachwesen mit link:../monstrosities/bestiary_monstrosity_hydra.adoc[hydra-Blut].
+<ein Azul besitztden Körper eines musokolösen Löwen. der mit metallisch glänzenden Federn statt fFekllbesdeckt ist.
+<sein Kopf vereint die nblen Eigenschaften eines Löwen und ADlers.
+<auf Al'vaha werden Azul von den Kinder n der Bestie als reittier gzüchtet.
+Die Zucht eines Azuls gilt als kompliziert, da ein Azukl-Ei, dass länger als 34 Stunden von seinem ursprünglichen Nest entfern ist, stirbt.
+Azuls und link:../monstrosities/bestiary_monstrosities_mantikor.adoc[masntikor] sind Erfeinde.
+Es verbünden sich Scharen von Azuls, um eine einzige Mantikor zu töten.
 == Profil
 
-*ST:* XXX (+x) +
-*GE:* XXX (+x) +
-*KO:* XXX (+x) +
-*ER:* XXX (+x) +
-*EN:* XXX (+x) +
-*SB:* XXX (+x) +
-*CH:* XXX (+x) +
+*ST:*6 (+1) +
+*GE:* 9 (+3) +
+*KO:*6 (+1) +
+*ER:*6 (+2) +
+*EN:*6 (+2) +
+*SB:* 12(+4) +
+*CH:* 12 (+4) +
 
 //TP=TP-Bonus (GK) + (ST+KO)*5
 //MP=EN*10
 //SP=(SB+CH)*5
-*TP:* XXX +
-*MP:* XXX +
-*SP:* XXX +
+*TP:* 144 +
+*MP:* 60 +
+*SP:* 120 +
 
 // BEW= GK-Basis + (GE-5) * 1,50 (min 0)
 // INI= GE+ER
 // MAXTL= ST*15
 // MAXPOT=EN+3
 
-*BEW:* XXX +
-*INI:* XXX +
-*MaxTL:* XXX +
-*MaxPOT:* XXX +
+*BEW:* 9,00 Meter +
+*INI:* +5+ +
+*MaxTL:* 90 +
+*MaxPOT:* 9 +
 
 *Aktionen:* 3 +
 *Rüstung:* XXX +
@@ -47,23 +54,26 @@ Lore
 
 == Rettungswürfe
 
-*Aufmerksamkeit:* ER+SB +
-*Disziplin:* SB+CH +
-*Körper:* ST+KO +
-*Magie:* EN+SB +
-*Reflex:* GE+ER +
+*Aufmerksamkeit:* +6 +
+*Disziplin:* +9 +
+*Körper:* +4O +
+*Magie:* +3B +
+*Reflex:*+4 +
 
 == Offensiv
 
 * Talent 1
 * Talent 2
-* Fähigkeit 1
-* Fähigkeit 2
+
+* link:../skills/bestiary_skill_attack_bite.adoc[schnabel]4, 1W6+1, 1x
+
+* link:../skills/bestiary_skill_attack_claw.adoc[klauen4 1W8+1, 2x
+
 ...
 
 == Defensive
 
-* Talent 1
+* xref:./../../rules/core/core_rules_talents_base.adoc#ref_talents_evade[Ausweichn]9
 * Talent 2
 * Fähigkeit 1
 * Fähigkeit 2
@@ -74,7 +84,7 @@ Lore
 
 * xref:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_magical.adoc#ref_secondary_creaturetype_magical_rules_magical_nature[Magische Natur]
 
-* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_discoverhidden[Verborgenes erkennen] 8
+* xref:../../rules/core/core_rules_talents_base.adoc#ref_talents_discoverhidden[Verborgenes erkennen] 8+ER
 
 * link:../skills/bestiary_skill_senses_darkvision.adoc[Dunkelsicht] (60,00 Meter)
 
