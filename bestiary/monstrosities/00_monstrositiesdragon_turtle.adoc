@@ -4,7 +4,7 @@
 * link:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_living.adoc[lebendig], link:../../rules/advanced/creaturetypes/secondary/creaturetype_secondary_draconic.adoc[Drachisch]
 * GK: 9
 * CP: 12000
-* Sprachen: drakonisch
+* Sprachen: drakonischund 1W3 humanoide nach Wahl des Sl
 
 == Beschreibung
 
@@ -13,54 +13,83 @@ Lore
 
 == Profil
 
-*ST:* 13 (+4) +
-*GE:* 9 (+3) +
-*KO:* 10 (++3) +
-*ER:* 6 (+1) +
-*EN:*9 (+3) +
-*SB:*9 (+3) +
-*CH:*10 (+3) +
+*ST:* 13 (+4)
+
+*GE:* 9 (+3)
+
+*KO:* 10 (++3)
+
+*ER:* 6 (+1)
+
+*EN:*9 (+3)
+
+*SB:*9 (+3)
+
+*CH:*10 (+3)
+
 
 //TP=TP-Bonus (GK) + (ST+KO)*5
 //MP=EN*10
 //SP=(SB+CH)*5
-*TP:* 205205 +
-*MP:* 90 +
-*SP:* 95 +
+*TP:* 205205
+
+*MP:* 90
+
+*SP:* 95
+
 
 // BEW= GK-Basis + (GE-5) * 1,50 (min 0)
 // INI= GE+ER
 // MAXTL= ST*15
 // MAXPOT=EN+3
 
-*BEW:* link:../skills/bestiary_skill_move_swim.adocschwimmen12,00 Meter] +, an Land:9,00 Meter
+*BEW:* link:../skills/bestiary_skill_move_swim.adocschwimmen12,00 Meter]
+an Land:9,00 Meter
 
-*INI:* +4+ +
 
-*MaxTL:* 195 +
+*INI:* +4+
 
-*MaxPOT:* 12 +
+
+*MaxTL:* 195
+
+
+*MaxPOT:* 12
+
 
 
 *Aktionen:* 3 +
-*Rüstung:* link:../skills/estiary_skill_modifikation_unbreakable.adoc.adoc[nunnaxchgiebigeatürliche Rüstung](8, alle Trefferzomen) +
+*Rüstung:* link:../skills/estiary_skill_modifikation_unbreakable.adoc.adoc[nunnaxchgiebigeatürliche Rüstung](8, alle Trefferzomen)
+
 *Resistenzen:* link:../skills/bestiary_skill_damageresistence.adoc[schadenaresastenz(Wasser)]
 
 
 *Immunitäten:
-* link:../skills/bestiary_skill_immunity_to_diseases.adoc[krsankheitsimmuität]+
-* link:../skills/bestiary_skill_immunity_to_poison.adoc[giftimmunität]+
-link:../skills/bestiary_skill_immunity_to_knockdown.adoc[nimmun gegenüber Nierdchlag]
+
+* link:../skills/bestiary_skill_immunity_to_diseases.adoc[krsankheitsimmuität]
+
+
+* link:../skills/bestiary_skill_immunity_to_poison.adoc[giftimmunität]
+
+
+* link:../skills/bestiary_skill_immunity_to_knockdown.adoc[nimmun gegenüber Nierdchlag]
+
+
 
 
 
 == Rettungswürfe
 
-*Aufmerksamkeit:*+4 +
-*Disziplin:* +9 +3 +
-*Körper:* +12+
-*Magie:* +16EN++
-*Reflex:* G+++4++
+*Aufmerksamkeit:*+4
+
+
+*Disziplin:* +12
+
+*Körper:* +12
+
+*Magie:* ++16+
+
+*Reflex:+9
+
 
 == Offensiv
 
@@ -100,3 +129,7 @@ link:../skills/specific/turtles/bestiary_skill_casrapace.adoc[panzer]
 
 == Regeln
 == Taktik
+Subtilität grhört nicht zu dem Qerkzeugkasten einer Srachenschildkröte.
+Qenn sie zum kampf gezwungen ist, oder freiwillig zu eigenen Belustigung diesen sucht,attackiert sie mit schnellen und brutalen Manövern.
+Gegen Schiffe versucht die drachenschildkröte diese zu beschädigenund zum kentern zu bringen.
+Drachenbschildkröten mögen es auch sehr, schwächere WQesen wie Humanoide für ihre Zwweckr durch Drohung und Einschüchterung einzuspannen.
