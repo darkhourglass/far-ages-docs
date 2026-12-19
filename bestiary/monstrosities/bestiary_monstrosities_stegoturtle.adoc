@@ -39,8 +39,19 @@ Lore
 *MaxPOT:* XXX +
 
 *Aktionen:* 3 +
-*Rüstung:* XXX +
-*Resistenzen:* XXX +
+*Rüstung:* link:../skills/bestiary_skill_naturalarmor_unbreakable.adoc[unnachgiebige natürlich Rüstung] nach Treafferzonen:
+
+* *kopf: 5
+
+* *arme, Bein, schwanz: jeweils 5
+
+* *panzer: 9
+
+
+
+
+*Resistenzen:* link:../skills/bestiary_skill_damageresistence.adoc[Schadensresistenz(Erde)]
+
 *Immunitäten:* XXX +
 
 == Rettungswürfe
@@ -61,10 +72,10 @@ Lore
 
 == Defensive
 
-* Talent 1
+*<<ref_bestiary_stegoturtle_rules_spiky_carapace,stacheliger Plsttenpanzer>>
 * Talent 2
-* Fähigkeit 1
-* Fähigkeit 2
+* li* Talent 2
+link:../skills/specific/turtles/bestiary_skill_casrapace.adoc[panzer]
 ...
 
 == Sonstiges
@@ -75,4 +86,13 @@ Lore
 * Fähigkeit 2
 
 == Regeln
+
+[[ref_bestiary_stegoturtle_rules_spiky_carapace]]
+
+=== stacheliger Plsttenpanzer
+der Panzer einer stegoschildkröte besteht aus schweren Knochenplatte und abstehernden mit scharfen kantn versehenen hornplatten.
+
+um die besondere Schutzfunktion darzuastellen, gilt, das alle xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_hits[treffer]immer auf die Trefferzone Panzergeleitet werden, sogar xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_projectiles_modifiers_aimedattack[gezielte Angriffe].
+
+Angreifer im xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_attacktypes_meleeattack[nahkampf]müssen bei einrm Treffer einen xref:../../rules/core/core_rules_2d10_system.adoc#ref_core_2d10_checks_saves_reflex[reflex-Rettungswurf] bestehen oder erhalten 1 W3 xref:../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_damage_inevitable[unsbwendbaren Schaden].
 == Taktik
