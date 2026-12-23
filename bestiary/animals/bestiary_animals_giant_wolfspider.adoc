@@ -13,19 +13,19 @@ Lore
 
 == Profil
 
-*ST:* 5 (+2) +
-*GE:* 6 (+3) +
-*KO:* 9 (+3) +
-*ER:* 9 (+3) +
-*EN:* 3 (+1) +
-*SB:* 6 (+2) +
+*ST:* 13 (+3) +
+*GE:* 8 (+2) +
+*KO:* 13 (+3) +
+*ER:* 12 (+4) +
+*EN:* 6 (+1) +
+*SB:* 8 (+2) +
 *CH:* 3 (+1) +
 *TP:* 90 +
 *MP:* 30 +
 *SP:* 45 +
 *BEW:* 12,00 Meter, link:../skills/bestiary_skill_move_climb.adoc[Klettern] 12,00 Meter +
 *INI:* +6 +
-*MaxTL:* 225 +
+*MaxTL:* 195 +
 *MaxPOT:* 6 +
 *Aktionen:* 3 +
 *Rüstung:* link:../skills/bestiary_skill_naturalarmor.adoc[Natürliche Rüstung] 5 (harte Chitinpanzerung auf allen Trefferzonen) +
@@ -34,11 +34,15 @@ Lore
 
 == Rettungswürfe
 
-*Aufmerksamkeit:* +5 +
-*Disziplin:* +4 +
-*Körper:* +5 +
-*Magie:* +4 +
-*Reflex:* +6 +
+*Aufmerksamkeit:* +10
+
+*Disziplin:* SB+3
+
+*Körper:* +6
+
+*Magie:* +2
+
+*Reflex:* +6 ++
 
 == Offensiv
 
