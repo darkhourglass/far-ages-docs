@@ -1,0 +1,137 @@
+= <exemplar der Elfen
+
+[quote, Ashken Wyldgast, Erzmagier]
+
+
+== Beschreibung
+
+Von allen Völkern sind <elfen. diejemigen, deren <seelen am Tiefsten zu reivhen scheinen.
+<doch selbst in voller perfektion dvheint es manvhe Elfen zu geben, die sind noch hmehr als solche.
+Dise Elfen sind Exempalars ihres Volkes- sie haben das elfein der sterblivhen Welt überwunden unfd folgen QWegen der Ältesten. jenen mystischen Vorfahren, die nur in Legenden exitieren.
+
+
+== Voraussetzungen
+
+Um um diesen Schicksalspfad azf Stufe 1 zu lernen, muss ein Charakter folgende Voraussetzungen erfüllen:
+
+
+* Character gerhört zu einem der folgenden Völler:
+** link:../../../core/races/core_races_elves_general.adoc[elf]
+** link:../../../core/races/core_races_elves_forest.adoc[Waldelf]
+*** link:../../../core/races/core_races_elves_night.adoc[Nachtelf]
+** link:../../../core/races/core_races_elves_star.adoc[Sternenelf]
+
+
+
+* Der Character muss von einem anderen Exemplar in die Wege der Ältesten eingeführt werden.
+* Alternativ kann der Charakter im Ermessen des SLs
+
+*x3
+
+*x4
+* x5
+
+
+
+== Stufen lernen
+
+haraktere können ohne weitere Einschränkungen Stufen lernen.
+
+== Stufe 1
+
+Auf Stufe 1 lernt der chicksalpfad die Fähigkeit <<exemplar_of_elves_talents, Talente der Elfen>>.
+
+== Maximale Stufe
+
+Der Schicksalspfad des Erzmagiers gibt keine maximale Stufe vor.
+
+== Fähigkeiten
+
+Folgende Fähigkeiten können Erzmagier pro Stufe lernen, vorausgesetzt, sie erfüllen die weiteren Voraussetzungen.
+
+
+
+[[exemplar_of_elves_talents]]
+=== Talente der Elfen
+*Voraussetzungen:* <Exemplar der Elfen Stufe 1+
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* - +
+*Überanstrengung:* - +
+*Beschreibung:* Mit Erlernen dieser Fähigkeit addiert der Elf eines folgrnden Talente als xref:../../../core/core_rules_charactercreation.adoc#ref_core_characters_spendcp[Berufstalente] zu deiner Liste von Talenten:
+
++xref:../../../core/core_rules_talents_base.adoc#ref_talents_art[Kunst]
+
++xref:../../../core/core_rules_talents_base.adoc#ref_talents_projectileweapons[projektilwaffen]
+
++xref:../../../core/core_rules_talents_base.adoc#ref_talents_evade[<susweichen]
+
++xref:../../../core/core_rules_talents_base.adoc#ref_talents_acrobatics[Akrobatik]
+
++xref:../../../core/core_rules_talents_base.adoc#ref_talents_sneak[<schleichen]
+
++xref:../../../core/core_rules_talents_base.adoc#ref_talents_hide[Berstecken]
+
+
+oder er darf ohn weitere CP-Kosten eine Talentstufe in einem der Talente lernen.
+Diese Fähigkeit kann mehrfsch gerlent wrden.
+[[exemplar_of_elves_skills]]
+== <fähigkeiten der Elfen
+*Voraussetzungen:*  exemplar der Elfen, Stufe 2+
+*Mindestwurf:* - +
+*Ungeübte Anwendung:*  +
+*Verwandtes Attribut:* +
+*Kampf:* xref
+*Überanstrengung:* +
+*Beschreibung:*
+Mit dieser Fähigkeit lernst Du eine der Fähigkeiten aus de  nachfolgenden Liste ohne zusätzlivhe CP susgeben zu müssen oder die Voaussetzungen zu rfüllen:
+* link:../../../core/skills/core_skill_weapontraining_projectile.adoc[affentraining [Projektilwaffe]]
+* link:../../../core/skills/core_skill_trick_shot.adoc[Trickschuss]
+* link:../../../core/skills/core_skill_agile.adoc[agil]
+* link:../../../core/skills/core_skill_horsebackarcher.adoc[Berittener Bogenschütze]
+
+
+
+Du ksannst diese Fähigkeit mehrfach lernen und jedes Mal eine neue Fähigkeit aus der Lidte elernen.
+[[exemplar_of_elves_impossible_akrobatics]]
+=== überagende Akrobatik
+*Voraussetzungen:* <exemplar der Elfen 4  +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:*
+
+*Verwandtes Attribut:*
+
+*Kampf:* xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_freeactions[freie Aktion]
+*Überanstrengung:* 2
+
+*Beschreibung:*
+
+setzt DuDein Talent xref:../../../core/core_rules_talents_base.adoc#ref_talents_acrobatics[<akrobatik] ein, darfst Du diese Fähigkeit als xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_freeactions[frei Aktion] aktivieren.
+für die Talent-Probe darfst Du rine der folgernden Optionen wäöhlen:
+* erhalte einen einmaligen xref:../../../core/core_rules_2d10_system.adoc#ref_core_2d10_checks_situationalmodifiers_bonus[Bonus ] von +10.
+* würfle die Probe mit xref:../../../core/core_rules_2d10_system.adoc#ref_core_2d10_checks_advantage[Vorteil]
+
+
+
+[[exemplar_of_elves_impossible_soul_of_light]]
+=== überagende Seele aus Licht
+*Voraussetzungen:* <exemplar der elfen 9  +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+
+*Überanstrengung:* +
+*Beschreibung:*
+
+link:../../../../bestiary/templates/bestiary_template_immortal.adoc[unsterblich].
+
+[[exemplar_of_agsinst_thr_ungraceful]]
+=== ügegen die ungräziösen
+*Voraussetzungen:* <exemplar der elfen 7  +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+
+*Überanstrengung:* +
+*Beschreibung:*
