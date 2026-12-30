@@ -30,14 +30,18 @@ sind, verbannen die Sternengeborenen als Strafe für ihren Frevel in
 Körper von primitiven Kreaturen.
 Das Sternenimperium zerfällt und andere Völker können sich frei entwickeln.
 
-Al'vaha wird zu dieser Zeit Heimat der xref:races_of_alvaha.adoc#ref_races_of_alvaha_firstpeople[ersten Völker].
+<<<ef_races_of_alvaha_firstpeople, ersten Völker>>.
 
 == Jüngste Geschichte von Al'vaha
 
-[[ref_recent_history_first_nation of_woodelves]]
+
+[[ref_recent_history_first_nation_of_woodelves]]
 === Die erst Nation des Waldelfen
 (-12.000)
-Auf Al'vaha gründen die xref:races_of_alvaha.adocref_races_of_alvaha_firstpeople[Waldelfen] als erste Humnoide eine Naition im Gebiet des xref:nations_and_factions/eastern_empires.adoc#ref_lore_eastern_empires_emeraldgulf_city_of_snakes[Smaragdgolfs].
+
+xref:../alvaha/races_of_alvaha.adoc#ref_races_of_alvaha_firstpeople[Waldelfen]
+Auf Al'vaha gründen die xxref:../alvaha/races_of_alvaha.adoc#ref_races_of_alvaha_firstpeople[Waldelfen]
+als erste Humnoide eine Naition im Gebiet des xref:nations_and_factions/eastern_empires.adoc#ref_lore_eastern_empires_emeraldgulf_city_of_snakes[Smaragdgolfs].
 Die Hauptstadt Al'Qulsairus soll später als Stadt der Schlangen bekannt werden.
 // TODO name and link
 Die Elfen verteidigten ihr neues Hoheitsgebiet gegen die Knopke und lenkten daher Ihre Aufmerksamkeit nicht auf andere Kontinente.
@@ -48,7 +52,7 @@ Die Elfen verteidigten ihr neues Hoheitsgebiet gegen die Knopke und lenkten dahe
 Nur wenige 1000 Jahre später trat das xref:ancient_history_of_alvaha.adoc#ref_ancient_history_first_schism_of_elves[erstes Schisma der Elfen] ein.
 Die neu erschienenen link:../../../rules/core/races/core_races_elves_night.adoc[Nachteflen]gründeten die Stadt xref:nations_and_factions/dead_lands.adoc#ref_lore_dead_lands_necropolis[Al'Farrilzum], um ihren nekromantischen Forschungen nachzugehen.
 
-[[ref_recent_history_second_arrivl_of_the_titans]]
+[[ref_recent_history_second_arrival_of_the_titans]]
 ==== Die Ankunft der Titanen
 (-3.900)
 Die Titanen stoßen bei ihren Reisen im Weltraum auf die Überreste des Sternenimperiums und entdecken Hinweise auf den Quell der Schöpfung.
@@ -84,6 +88,7 @@ Innerhalb weniger Jahre wurden auch die folgenden berühmten Siedlungen und Stä
 * xref:nations_and_factions/aleth_and_illusk.adoc[Aleth und Illusk]
 * xref:nations_and_factions/frozen_land_of_kchurn.adoc#lore_kchurn_first_settlement[Caer Alterra]
 * xref:nations_and_factions/frozen_land_of_kchurn.adoc#lore_kchurn_lastharbor[Letzthafen]
+link:cities/cities_stratum_cityof_arts.adoc[Stratum, Stadt der Künste]
 
 [[ref_recent_history_second_schism_of_elves]]
 === Das zweite Elfen Schisma
@@ -141,9 +146,13 @@ Dieser erhält später den Namen Drachenmond. Die Drachen bemerken, dass der Got
 unter dem Eis wieder ruht.
 
 Um einen direkten Konflikt mit den Titanen zu vermeiden, stationiet Allschwinge drei Wächterdrachn auf Al'vaha:
+
 * xref:nations_and_factions/dragons_of_alvaha.adoc#ref_dragons_of_alvaha_flametail[Flammenschweif]
-* xref:nations_and_factions/dragons_of_alvaha.adoc#ref_dragons_of_alvaha_spaphirewing[Saphirflügel]
+
+* xref:nations_and_factions/dragons_of_alvaha.adoc#_sapphirflügel[Saphirflügel]
+
 * xref:nations_and_factions/dragons_of_alvaha.adoc#ref_dragons_of_alvaha_nightwind[Nachtwind]
+
 
 [[ref_recent_history_fall_of_the_titans]]
 === Der Fall der Titanen
