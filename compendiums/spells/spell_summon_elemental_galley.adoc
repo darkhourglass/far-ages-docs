@@ -1,15 +1,15 @@
 = Beschwöre Elementare Galeere
 
-*Arkanes Geheimnis:* Nein +
+*Arkanes Geheimnis:* Ja +
 *POT:* 13 +
 *Rettungswurf:* Nein +
 *Komponenten:* Formel, Zutat (Saphire im Wert von 2000 Silbermünzen) +
-*Fokus:* Wasser, Beschwörung +
+*Fokus:* Wasser, luft, Beschwörung +
 *Vorbereitung:* 1 Stunde (Ritual) +
 *Reichweite:* 24,00 Meter +
 *Anzahl der Ziele:* 1 Wasserfläche +
 *Dauer:* 24 Stunden +
-*Effekt:* Du beschwörst ein mächtiges Elementar des Wassers und bestichst es mit einem wertvollen Edelstein, die Form einer Galeere aus Wasser anzunehmen.
+*Effekt:* Du beschwörst ein mächtiges Elementar des Wassers und bestichst es mit einem wertvollen Edelstein, die Form einer Galeere aus Wasser oder Luft anzunehmen.
 Die Galeere segelt ohne Windkraft, sondern bewegt sich von alleine über das Wasser.
 Alleine Dein Wille bestimmt, wohin das Schiff segelt.
 Weiterhin kann kein Sturm das Schiff zum Kentern bringen, jedoch spürt man an Bord den Wellengang wie auf jedem anderen Schiff.
@@ -21,9 +21,14 @@ Es ist vor allem nicht konstant nass.
 
 Die Wasserfläche muss ausreichend groß sein, um ein entsprechendes Schiff in seinen Dimensionen zu halten.
 
+Beginnst Du Deinen xref:../../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_cycle_battlephase_own_turn[eigenen Zug]an Bord der Gallereksnnst Du eine xref:../../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_additionalactions_bonusactions[Bonus-Aktion]] einsetzen, um die <gallere zu bwegen.
+
+Die <galeere kannxref:../../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_movementtypes_flying[Schwimmen 12,00 Meter], wenn sie sich asuf Wasser befindet.
+
 Sollte die Galeere jemals den direkten Kontakt zu der Wasserfläche verlieren, so löst sie sich auf. +
 *Zusätzliche Effekte:* +
 +5 MP: Dauer +24 Stunden +
 +50 MP, +5 POT: Vorbereitung 1 Kampfphase (kein Ritual) +
++ 5ß MP, +5 POt: elentare <gallere erhält bewegungoption:xref:../../../rules/core/core_rules_battlesystem.adoc#ref_core_battle_movementtypes_flying[Fliegen 12,00 Meter]
 
 //TODO link ship

@@ -1,0 +1,163 @@
+= Exemplar der Menschen
+
+
+== Beschreibung
+
+Exeemplars der Menschen ewrden asuch Elans genasnnte und strahlen die Eigenschaften ihres Volkesb esonders stark sus: den unbedingten Willen nach Freiheit, dem Astreben nach individualität.
+Kreaativität, erfindereichtum undde Srang eines natürlichen <entdeckers kennzeichnn das streben eines <elans.
+
+
+== Voraussetzungen
+
+Um Erzmagier Stufe 1 zu lernen, muss ein Charakter folgende Voraussetzungen erfüllen:
+
+*x1
+
+*x2
+
+*x3
+
+*x4
+* x5
+
+
+
+== Stufen lernen
+
+haraktere können ohne weitere Einschränkungen Stufen lernen.
+
+== Stufe 1
+
+Auf Stufe 1 lernt der chicksalpfsd imm Erzmagier im
+
+== Maximale Stufe
+
+Der Schicksalspfad des Erzmagiers gibt keine maximale Stufe vor.
+
+== Fähigkeiten
+
+Folgende Fähigkeiten können Erzmagier pro Stufe lernen, vorausgesetzt, sie erfüllen die weiteren Voraussetzungen.
+
+[[ref_archmage_arkanemight]]
+=== Arkane Macht
+.Riualisierte Arkana
+====
+Der Zauber link:../../../../compendiums/spells/spell_fun_with_doors.adoc[Spaß mit Türen] hat eine Dauer von 10 Kampfphasen und einer POT von 9.
+Mit dieser Fähgikeit ändert sich seine Vorbereitung auf 30 Minuten (Ritual) und seine Dauer auf 10 Stunden.
+====
+
+[HINT]
+Der Erzmagier darf im Rahmen dieser Fähigkeit die POT des Zaubers durch zusätzliche Effekte erhöhen und muss diese nutzen, um die dauer des Rituals zu ermitteln.
+Die POT auf andere Weise zu erhöhen ist nicht möglich.
+
+
+[[ref_archmage_display_magic_ban_expert]]
+=== Magebann Experte
+*Voraussetzungen:* <<ref_archmage_arkanemight,Arkaner Wille>>, link:../../../core/skills/spellcasting/core_skill_counterspell.adoc[Gegenzauber] +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* - +
+*Überanstrengung:* - +
+*Beschreibung:* Mit Erlernen dieser Fähigkeit addiert der Erzmagier seine Stufen im Talent Erzmagier zu allen Proben zum xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_dispel_magic[Magiebann].
+
+
+[[ref_archmage_display_spell_mirror]]
+=== Zauberspiegel
+*Voraussetzungen:* <<ref_archmage_display_magic_ban_expert,Magebann Experte>> +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_reactions[Reaktion] +
+*Überanstrengung:* 5 +
+*Beschreibung:* Bei einem erfolgreichen xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_dispel_magic[Magiebann] darfst Du diese Fähigkeit für 5 Punkte xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_damage_strain[Überanstrengung] einsetzen und den gebannten Zauber auf den Zaubernden zurückwerfen.
+Zauber mit einem konkreten Ziel, zielen auf den Zaubernden.
+Zauber mit einem Ziel Punkt, versetzen diesen auf den Zaubernden.
+
+[[ref_archmage_display_personal_enchantment]]
+=== Persönliche Verzauberung
+*Voraussetzungen:* Erzmagier 6 +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_rules_spellcasting_spellspecifics_preparation_rituals[Ritual], siehe Beschreibung
+*Überanstrengung:* - +
+*Beschreibung:*
+Der Erzmagier darf einen beliebigen ihm bekannten Zauberspruch mit dem Ziel "Selbst" als Ritual mit einer Dauer von 4 Stunden aussprechen.
+Dann wird die Dauer des Zauberspruches "Permananet".
+Der Erzmagier kann eine betehende persönliche Verzauberung jederzeit durch eine Andere ersetzen, wenn er das Ritual durchführt.
+
+
+===Fähigkeit 1
+*Voraussetzungen:*  +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* - +
+*Überanstrengung:*  +
+*Beschreibung:*
+.
+
+
+[[ref_archmage_spell_manipulation]]
+=== Zauber Manipulation
+*Voraussetzungen:* Erzmagier 10, <<ref_archmage_display_magic_ban_expert,Magiebann-Experte>> +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_reactions[Reakion] +
+*Überanstrengung:* 5 +
+*Beschreibung:*
+Mit dieser Fähigkeit kann der Erzmagier die Zaubersprüche anderer, die in seiner Gegenwart zaubern, subtil manipulieren.
+Möchte er diese Fähigkeit einsetzen, muss er zunächst einen erfolgreichen xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_counter_spell[spontanen Magiebann] würfeln.
+Der betroffene Zauber wird nicht genannt, allerdings darf der Erzmagier eine der folgenen xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_rules_spellcasting_spellspecifics[Eigensschaften] manipulieren:
+
+*Ziele:* Der Erzmagier darf ein neues valides Ziel innerhalb der Reichweite wählen. Existiert kein passenden Ziel, hat die Manipulation keine Wirkung.
+*Dauer:* Die Dauer des Zaubeeffekts wird halbiert.
+*Zusätzliche Effekte:* Ein für diesen Zauber gewählter zusätzlicher Effekt ist unwirksam.
+
+[[ref_archmage_levitating_spellpreparation]]
+=== Levitierende Vorbereiung
+*Voraussetzungen:* Erzmagierr 5 +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_actions_spell_preparation[Zauber Vorbereitung]
+*Überanstrengung:* 3 +
+*Beschreibung:*
+Du kannst diese Fähigkeit aktivieren, wenn Du Aktion xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_actions_spell_preparation[Zauber Vorbereitung] nutzt.
+Die magischen Energien, die Du während der Vorbereitung eins Zaubers aus dem Aether kanaliierst, bringen Deinen Körper zum schweben.
+Für die Dauer der Vorbereitung stehst Du unter dem effekt link:../../../../bestiary/skills/bestiary_skill_natural_levitation.adoc[natürliche Levitation].
+Du kannst diese FDähigkeit auch mit anderen Fähigkeiten, die wähend der o.g. Akion aktiv sind kombinieren.
+
+[[ref_archmage_hardend_spellpreparation]]
+=== Gehätetete Vorbereiung
+*Voraussetzungen:* Erzmagierr 8 +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_actions_spell_preparation[Zauber Vorbereitung]
+*Überanstrengung:* 3 +
+*Beschreibung:*
+Du kannst diese Fähigkeit aktivieren, wenn Du Aktion xref:../../../core/core_rules_battlesystem.adoc#ref_core_battle_actions_spell_preparation[Zauber Vorbereitung] nutzt.
+Die magischen Energien, die Du während der Vorbereitung eins Zaubers aus dem Aether kanaliierst, legen diese eine schütznde Hülle um Dich.
+Für die Dauer der Vorbereitung stehst Du unter dem effekt link:../../../../bestiary/skills/bestiary_skill_damageresistence.adoc[schadensresistnz (Pysich)].
+Du kannst diese FDähigkeit auch mit anderen Fähigkeiten, die wähend der o.g. Akion aktiv sind kombinieren.
+
+[[ref_archmage_hardend_higher_educaion]]
+=== Weiterführende Studien
+*Voraussetzungen:* Erzmagierr 8 +
+*Mindestwurf:* - +
+*Ungeübte Anwendung:* - +
+*Verwandtes Attribut:* - +
+*Kampf:* - passiv
+*Überanstrengung:* +
+*Beschreibung:* Dein Wissen ûm Arkane Künst erweitet sich, Du darfst eine weitere xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_lore_spells_and_schools[Zauberspruch-Liste] (keine schule!) oder xref:../../../core/core_rules_magic_base.adoc#ref_core_magic_schools_learning_supplement_spelllists[ ergänzenden Zauberspruchlisten]
+lernen und Deinem Talnent xref:../../../core/core_rules_talents_base.adoc#ref_talents_spellcasting[SpruchZauberei] hinzufügen, d.h. du kannst Zauber von der Lite lernen aussprechen. Folgende reguläre Zauberspuchliten stehen zur Verfüung:
+
+* xxx+
+* xxx+
+
+Ht ine dieser listen oder eränzende List Voraussetzungn, musst du Diese erfüllen.
+DU must außerdem begründen, wie Dein Charkter an das Wissen um die liste kommt.
+Der SL hat üblicherweise das letzt WOrt, was du mit dieser Fähigkeit lernen kannst.
